@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "timestamp": "2026-11-29 20:22:58",
+  "engine": "gpu",
+  "source": "keyall",
+  "target": "f6f5431d25bbf7b12e8add9af5e3475c44a0a5b8",
+  "targets": [
+    "f6f5431d25bbf7b12e8add9af5e3475c44a0a5b8"
+  ],
+  "mode": "cartesian",
+  "scan_mode": "random",
+  "seed": "9e31c9711cfa37ea",
+  "nb_blocks": 3435973837,
+  "hash_mode": "both",
+  "min": "400085000000000000",
+  "max": "7fff85ffffffffffff",
+  "p1s": "4000",
+  "p1e": "7fff",
+  "p1_len": 4,
+  "p2s": "85000000000000",
+  "p2e": "85ffffffffffff",
+  "p2_len": 14,
+  "p3s": "",
+  "p3e": "",
+  "p3_len": 0,
+  "suffix_len": 14,
+  "suffix_windowed": true,
+  "nb_prefix": 16384,
+  "total_space": "4611686018427387904",
+  "total_iter": 1001935339520,
+  "elapsed": 870.107,
+  "final": false,
+  "nb_gpu": 2,
+  "thread_count": 40960,
+  "positions": [
+    "000000000000000000000000000000000000000000000000008518c7d1850000",
+    "0000000000000000000000000000000000000000000000000085235cb5c14000"
+  ],
+  "keys_done": [
+    524791316480,
+    477144023040
+  ],
+  "wave_pos": [
+    1564,
+    1423
+  ]
+}
